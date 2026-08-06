@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>A Casa da Criança | Tradição e Cuidado em Rio do Sul-SC</title>
+    <!-- Tailwind CSS para Estilização Moderna e Responsiva -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" rel="stylesheet">
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap');
+        body { font-family: 'Inter', sans-serif; }
+    </style>
+</head>
+<body class="bg-slate-50 text-slate-800 antialiased min-h-screen flex flex-col justify-between">
+
+    <!-- CABEÇALHO / HERO SECTION -->
+    <header class="bg-slate-900 text-white border-b border-slate-800 sticky top-0 z-50">
+        <div class="max-w-6xl mx-auto px-4 py-4 flex flex-col md:flex-row justify-between items-center gap-4">
+            <div class="flex items-center space-x-3">
+                <div class="bg-indigo-600 text-white p-2.5 rounded-lg shadow-md">
+                    <i class="fa-solid font-bold text-xl fa-child-reaching"></i>
+                </div>
+                <div>
+                    <h1 class="text-2xl font-bold tracking-tight leading-none">A Casa da Criança</h1>
+                    <p class="text-xs text-slate-400 mt-1">A Casa da Crianca LTDA</p>
+                </div>
+            </div>
+            
+            <div class="flex items-center gap-2">
+                <span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full text-xs font-semibold bg-emerald-500/10 text-emerald-400 border border-emerald-500/20">
+                    <span class="w-2 h-2 rounded-full bg-emerald-500 animate-pulse"></span> Situação Ativa
+                </span>
+                <span class="px-3 py-1 rounded-full text-xs font-medium bg-slate-800 text-slate-300 border border-slate-700">
+                    CNPJ: 42.725.720/0001-64
+                </span>
+            </div>
+        </div>
+    </header>
+
+    <main class="max-w-6xl mx-auto px-4 py-8 flex-grow space-y-10">
+
+        <!-- DESTAQUE DOS PRINCIPAIS SERVIÇOS NO TOPO DA PÁGINA -->
+        <section>
+            <div class="mb-6">
+                <h2 class="text-xs font-bold uppercase tracking-wider text-indigo-600 mb-1">Nossa Atuação</h2>
+                <h3 class="text-2xl font-bold text-slate-900">Principais Serviços & Segmentos</h3>
+            </div>
+            
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+                <!-- Serviço 1 -->
+                <div class="bg-white p-6 rounded-xl border border-slate-200 shadow-sm hover:shadow-md transition-shadow">
+                    <div class="w-12 h-12 bg-indigo-50 text-indigo-600 rounded-lg flex items-center justify-center text-xl mb-4">
+                        <i class="fa-solid fa-shirt"></i>
+                    </div>
+                    <h4 class="text-lg font-bold text-slate-900 mb-2">Moda Infantil & Juvenil</h4>
+                    <p class="text-sm text-slate-600 leading-relaxed">
+                        Comércio especializado em vestuário e confecções para bebês e crianças, oferecendo peças confortáveis, de alta durabilidade e excelente acabamento.
+                    </p>
+                </div>
+
+                <!-- Serviço 2 -->
+                <div class="bg-white p-6 rounded-xl border border-slate-200 shadow-sm hover:shadow-md transition-shadow">
+                    <div class="w-12 h-12 bg-indigo-50 text-indigo-600 rounded-lg flex items-center justify-center text-xl mb-4">
+                        <i class="fa-solid fa-baby-carriage"></i>
+                    </div>
+                    <h4 class="text-lg font-bold text-slate-900 mb-2">Artigos para Enxoval & Acessórios</h4>
+                    <p class="text-sm text-slate-600 leading-relaxed">
+                        Linha completa de produtos para recém-nascidos e utilidades infantis, garantindo praticidade, cuidado e conveniência para as famílias.
+                    </p>
+                </div>
+
+                <!-- Serviço 3 -->
+                <div class="bg-white p-6 rounded-xl border border-slate-200 shadow-sm hover:shadow-md transition-shadow">
+                    <div class="w-12 h-12 bg-indigo-50 text-indigo-600 rounded-lg flex items-center justify-center text-xl mb-4">
+                        <i class="fa-solid fa-comments"></i>
+                    </div>
+                    <h4 class="text-lg font-bold text-slate-900 mb-2">Atendimento Direto & WhatsApp</h4>
+                    <p class="text-sm text-slate-600 leading-relaxed">
+                        Suporte personalizado de vendas e consultoria de produtos com canal direto via WhatsApp, proporcionando agilidade e facilidade nas compras.
+                    </p>
+                </div>
+            </div>
+        </section>
+
+        <!-- DADOS CADASTRAIS + CONTATO & LOCALIZAÇÃO -->
+        <div class="grid grid-cols-1 lg:grid-cols-3 gap-8">
+            
+            <!-- INFORMAÇÕES DE REGISTRO -->
+            <div class="lg:col-span-2 bg-white rounded-xl border border-slate-200 shadow-sm p-6">
+                <div class="border-b border-slate-100 pb-4 mb-6">
+                    <h3 class="text-lg font-bold text-slate-900 flex items-center gap-2">
+                        <i class="fa-solid fa-id-card text-indigo-600"></i> Informações Cadastrais da Empresa
+                    </h3>
+                </div>
+
+                <div class="grid grid-cols-1 sm:grid-cols-2 gap-y-4 gap-x-6 text-sm">
+                    <div>
+                        <span class="block text-xs font-semibold text-slate-400 uppercase">Razão Social</span>
+                        <span class="font-medium text-slate-900">A Casa da Crianca LTDA</span>
+                    </div>
+
+                    <div>
+                        <span class="block text-xs font-semibold text-slate-400 uppercase">Nome Fantasia</span>
+                        <span class="font-medium text-slate-900">A Casa da Crianca</span>
+                    </div>
+
+                    <div>
+                        <span class="block text-xs font-semibold text-slate-400 uppercase">CNPJ</span>
+                        <span class="font-medium text-slate-900">42.725.720/0001-64</span>
+                    </div>
+
+                    <div>
+                        <span class="block text-xs font-semibold text-slate-400 uppercase">Data de Abertura</span>
+                        <span class="font-medium text-slate-900">15/07/2021 (5 anos)</span>
+                    </div>
+
+                    <div>
+                        <span class="block text-xs font-semibold text-slate-400 uppercase">Porte Empresarial</span>
+                        <span class="font-medium text-slate-900">Micro Empresa</span>
+                    </div>
+
+                    <div>
+                        <span class="block text-xs font-semibold text-slate-400 uppercase">Natureza Jurídica</span>
+                        <span class="font-medium text-slate-900">Sociedade Empresária Limitada</span>
+                    </div>
+
+                    <div>
+                        <span class="block text-xs font-semibold text-slate-400 uppercase">Tipo / Situação</span>
+                        <span class="font-medium text-slate-900">Matriz / Ativa</span>
+                    </div>
+
+                    <div>
+                        <span class="block text-xs font-semibold text-slate-400 uppercase">Capital Social</span>
+                        <span class="font-medium text-slate-900">R$ 100.000,00</span>
+                    </div>
+
+                    <div>
+                        <span class="block text-xs font-semibold text-slate-400 uppercase">Opção pelo Simples</span>
+                        <span class="font-medium text-slate-900">Sim (desde 15/07/2021)</span>
+                    </div>
+
+                    <div>
+                        <span class="block text-xs font-semibold text-slate-400 uppercase">Opção pelo MEI</span>
+                        <span class="font-medium text-slate-900">Não</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- CONTATO E LOCALIZAÇÃO -->
+            <div class="space-y-6">
+                
+                <!-- Card de Contato -->
+                <div class="bg-slate-900 text-white rounded-xl p-6 shadow-sm">
+                    <h3 class="text-lg font-bold mb-4 flex items-center gap-2">
+                        <i class="fa-solid fa-headset text-indigo-400"></i> Canais de Atendimento
+                    </h3>
+                    
+                    <div class="space-y-4 text-sm">
+                        <div class="flex items-start gap-3">
+                            <i class="fa-solid fa-envelope text-indigo-400 mt-1"></i>
+                            <div>
+                                <span class="block text-xs text-slate-400 uppercase">E-mail</span>
+                                <a href="mailto:acasadacrianca02@gmail.com" class="text-indigo-300 hover:underline break-all">
+                                    acasadacrianca02@gmail.com
+                                </a>
+                            </div>
+                        </div>
+
+                        <div class="flex items-start gap-3">
+                            <i class="fa-brands fa-whatsapp text-emerald-400 mt-1 text-base"></i>
+                            <div>
+                                <span class="block text-xs text-slate-400 uppercase">Telefone / WhatsApp</span>
+                                <a href="https://wa.me/5547989120062" target="_blank" class="text-white hover:underline font-semibold">
+                                    (47) 98912-0062
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Card de Localização -->
+                <div class="bg-white rounded-xl border border-slate-200 shadow-sm p-6">
+                    <h3 class="text-lg font-bold text-slate-900 mb-4 flex items-center gap-2">
+                        <i class="fa-solid fa-location-dot text-indigo-600"></i> Endereço
+                    </h3>
+                    
+                    <p class="text-sm text-slate-700 leading-relaxed mb-4">
+                        Rua Dos Vereadores, 3390<br>
+                        Valada Itoupava — Rio do Sul/SC<br>
+                        CEP: 89162-830
+                    </p>
+
+                    <div class="p-3 bg-slate-50 border border-slate-100 rounded-lg text-xs text-slate-500">
+                        <strong>Correspondência:</strong><br>
+                        A Casa da Crianca A Casa da Crianca LTDA<br>
+                        Rua Dos Vereadores 3390, Valada Itoupava, Rio do Sul SC, CEP 89162-830
+                    </div>
+                </div>
+
+            </div>
+        </div>
+
+    </main>
+
+    <!-- RODAPÉ INSTITUCIONAL -->
+    <footer class="bg-white border-t border-slate-200 py-6 mt-12">
+        <div class="max-w-6xl mx-auto px-4 text-center text-xs text-slate-500 space-y-1">
+            <p>© 2026 A Casa da Criança LTDA — Todos os direitos reservados.</p>
+            <p>Rio do Sul, Santa Catarina</p>
+        </div>
+    </footer>
+
+</body>
+</html>
